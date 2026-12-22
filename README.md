@@ -39,7 +39,8 @@ java Main
 ```
 
 ## D. Screenshots
-![Program Output](docs/screenshots/output.png)
+<img width="1267" height="616" alt="image" src="https://github.com/user-attachments/assets/e59d8a8a-e258-4506-926f-aa4353449ec0" />
+
 
 ## E. Reflection Section
 Using inheritance simplified the design because common fields (`brand`, `year`, `driver`) and shared driver logic stayed in one `Vehicle` superclass instead of being duplicated in `Car`, `Motorcycle`, and `Truck`. Storing all three types inside a single `Vehicle[]` array in `Main.java` also made it easy to process them in one loop. Method overriding allowed each vehicle type to print its own start/stop messages and display its specific details while still reusing `super.displayInfo()`.
